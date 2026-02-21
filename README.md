@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am in final year of computer science bachelors, I am <br>actively looking for jobs in IT fields to get industry exposure<br>. And my dream is to become a Cyber Security Professional.<br>
+I am currently in the final year of my Bachelor's degree in Computer Science and actively seeking opportunities in the IT industry to gain practical experience and professional exposure. I aspire to build a strong career in cybersecurity and work towards becoming a skilled Cybersecurity Professional.<br>
 
 
 ## 🌐 Socials:
